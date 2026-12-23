@@ -43,8 +43,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://cp.cloudflare.com/generate_204",
       "probeInterval": "1m",
@@ -471,30 +471,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -513,6 +490,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -549,8 +549,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -1299,8 +1299,8 @@
     "observatory": {
       "subjectSelector": [
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://cp.cloudflare.com/generate_204",
       "probeInterval": "1m",
@@ -1366,30 +1366,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -1408,6 +1385,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -1433,8 +1433,8 @@
           "tag": "all-servers",
           "selector": [
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -2496,8 +2496,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://www.youtube.com/generate_204",
       "probeInterval": "1m",
@@ -2924,30 +2924,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -2966,6 +2943,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -3002,8 +3002,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -3522,8 +3522,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://gemini.google.com/generate_204",
       "probeInterval": "1m",
@@ -3950,30 +3950,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -3992,6 +3969,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -4028,8 +4028,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -4193,8 +4193,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://www.tiktok.com/",
       "probeInterval": "1m",
@@ -4621,30 +4621,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -4663,6 +4640,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -4699,8 +4699,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -4864,8 +4864,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://www.instagram.com/",
       "probeInterval": "1m",
@@ -5292,30 +5292,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -5334,6 +5311,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -5370,8 +5370,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -5535,8 +5535,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://web.telegram.org/",
       "probeInterval": "1m",
@@ -5963,30 +5963,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -6005,6 +5982,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -6041,8 +6041,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -6206,8 +6206,8 @@
         "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
         "🇸🇪_🎮_Швеция_📶_Youtube_📺",
         "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-        "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
       ],
       "probeUrl": "https://max.ru/",
       "probeInterval": "1m",
@@ -6634,30 +6634,7 @@
         }
       },
       {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -6676,6 +6653,29 @@
           "hysteriaSettings": {
             "version": 2,
             "auth": "d5e2df6a-c586-4395-ad29-6c7ccb80cb49"
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
           }
         }
       },
@@ -6712,8 +6712,8 @@
             "🇫🇮_🎮_Финляндия_📶_Gemini_🤖",
             "🇸🇪_🎮_Швеция_📶_Youtube_📺",
             "🇨🇿_Чехия_hy2_⚡📶_Youtube_📺",
-            "🇦🇹_Австрия_—_Вена_⛄_🥛",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
           ],
           "strategy": {
             "type": "leastPing"
@@ -7448,7 +7448,7 @@
     "observatory": {
       "subjectSelector": [
         "🇳🇱_🎮_NL_⚡📶_Youtube_📺",
-        "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+        "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛"
       ],
       "probeUrl": "https://cp.cloudflare.com/generate_204",
       "probeInterval": "1m",
@@ -7526,7 +7526,7 @@
         }
       },
       {
-        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂",
+        "tag": "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛",
         "protocol": "hysteria",
         "settings": {
           "version": 2,
@@ -7570,12 +7570,287 @@
           "tag": "all-servers",
           "selector": [
             "🇳🇱_🎮_NL_⚡📶_Youtube_📺",
-            "🇳🇱_Нидерланды_—_Амстердам_⛄_🏂"
+            "🇳🇱_Нидерланды_—_Амстердам_⛄_🥛"
           ],
           "strategy": {
             "type": "leastPing"
           },
           "fallbackTag": "🇳🇱_🎮_NL_⚡📶_Youtube_📺"
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ads-all",
+            "domain:doubleclick.net",
+            "domain:googleadservices.com",
+            "domain:googlesyndication.com",
+            "domain:googletagservices.com",
+            "domain:googletagmanager.com",
+            "domain:google-analytics.com",
+            "domain:adservice.google.com",
+            "domain:pagead2.googlesyndication.com",
+            "domain:googleads.g.doubleclick.net",
+            "domain:static.doubleclick.net",
+            "domain:ad.youtube.com",
+            "domain:ads.youtube.com",
+            "domain:youtube.cleverads.vn",
+            "domain:imasdk.googleapis.com",
+            "domain:admob.com",
+            "domain:app-measurement.com",
+            "domain:adnxs.com",
+            "domain:adsrvr.org",
+            "domain:criteo.com",
+            "domain:taboola.com",
+            "domain:outbrain.com",
+            "domain:moatads.com",
+            "domain:scorecardresearch.com",
+            "domain:unityads.unity3d.com",
+            "domain:applovin.com",
+            "domain:mopub.com",
+            "domain:inmobi.com",
+            "domain:adcolony.com",
+            "domain:vungle.com",
+            "domain:ironsrc.com",
+            "domain:supersonicads.com",
+            "domain:chartboost.com",
+            "domain:facebook.net",
+            "domain:an.facebook.com",
+            "domain:an.yandex.ru",
+            "domain:awaps.yandex.net",
+            "domain:mc.yandex.ru",
+            "domain:adfox.yandex.ru",
+            "domain:adfox.ru",
+            "domain:yabs.yandex.ru",
+            "domain:ad.mail.ru",
+            "domain:top-fwz1.mail.ru",
+            "domain:mytarget.my.com",
+            "domain:target.my.com",
+            "domain:ads.vk.com",
+            "domain:ad.adriver.ru",
+            "domain:begun.ru"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "geosite:category-ru",
+            "geosite:category-gov-ru",
+            "geosite:yandex",
+            "geosite:vk",
+            "geosite:mailru",
+            "regexp:.*\\.ru$",
+            "regexp:.*\\.su$",
+            "regexp:.*\\.xn--p1ai$",
+            "regexp:.*\\.xn--p1acf$",
+            "domain:sberbank.com",
+            "domain:tinkoff.ru",
+            "domain:gosuslugi.ru",
+            "domain:2gis.com",
+            "domain:wildberries.ru",
+            "domain:ozon.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "balancerTag": "all-servers"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🇸🇪 Автовыбор Швеция",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        {
+          "address": "77.88.8.8",
+          "domains": [
+            "geosite:category-ru",
+            "regexp:.*\\.ru$",
+            "regexp:.*\\.su$",
+            "regexp:.*\\.xn--p1ai$"
+          ],
+          "skipFallback": true
+        },
+        "1.1.1.1",
+        "8.8.8.8"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "policy": {
+      "levels": {
+        "0": {
+          "handshake": 4,
+          "connIdle": 300
+        }
+      }
+    },
+    "observatory": {
+      "subjectSelector": [
+        "🇸🇪_🎮_Швеция_📶_Youtube_📺",
+        "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
+      ],
+      "probeUrl": "https://cp.cloudflare.com/generate_204",
+      "probeInterval": "1m",
+      "enableConcurrency": true
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      },
+      {
+        "tag": "http-in",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "settings": {},
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "🇸🇪_🎮_Швеция_📶_Youtube_📺",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "46.243.205.198",
+              "port": 443,
+              "users": [
+                {
+                  "id": "1f8fcf63-0409-457a-ab8c-7d128314e96c",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "46.243.205.198",
+            "fingerprint": "firefox",
+            "alpn": [
+              "http/1.1"
+            ]
+          },
+          "wsSettings": {
+            "path": "/api/v2/session/CAgikYAkk4z7",
+            "headers": {
+              "Host": "87.242.94.43"
+            }
+          }
+        }
+      },
+      {
+        "tag": "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅",
+        "protocol": "hysteria",
+        "settings": {
+          "version": 2,
+          "address": "50.7.38.243",
+          "port": 443
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {}
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole",
+        "settings": {
+          "response": {
+            "type": "http"
+          }
+        }
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "balancers": [
+        {
+          "tag": "all-servers",
+          "selector": [
+            "🇸🇪_🎮_Швеция_📶_Youtube_📺",
+            "🇸🇪_->_🇳🇱_Нидерланды_—_Амстердам_⛄_🎅"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          },
+          "fallbackTag": "🇸🇪_🎮_Швеция_📶_Youtube_📺"
         }
       ],
       "rules": [
@@ -7823,244 +8098,6 @@
             "type": "leastPing"
           },
           "fallbackTag": "🇺🇲_США_🐌📶_Gemini_🤖"
-        }
-      ],
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all",
-            "domain:doubleclick.net",
-            "domain:googleadservices.com",
-            "domain:googlesyndication.com",
-            "domain:googletagservices.com",
-            "domain:googletagmanager.com",
-            "domain:google-analytics.com",
-            "domain:adservice.google.com",
-            "domain:pagead2.googlesyndication.com",
-            "domain:googleads.g.doubleclick.net",
-            "domain:static.doubleclick.net",
-            "domain:ad.youtube.com",
-            "domain:ads.youtube.com",
-            "domain:youtube.cleverads.vn",
-            "domain:imasdk.googleapis.com",
-            "domain:admob.com",
-            "domain:app-measurement.com",
-            "domain:adnxs.com",
-            "domain:adsrvr.org",
-            "domain:criteo.com",
-            "domain:taboola.com",
-            "domain:outbrain.com",
-            "domain:moatads.com",
-            "domain:scorecardresearch.com",
-            "domain:unityads.unity3d.com",
-            "domain:applovin.com",
-            "domain:mopub.com",
-            "domain:inmobi.com",
-            "domain:adcolony.com",
-            "domain:vungle.com",
-            "domain:ironsrc.com",
-            "domain:supersonicads.com",
-            "domain:chartboost.com",
-            "domain:facebook.net",
-            "domain:an.facebook.com",
-            "domain:an.yandex.ru",
-            "domain:awaps.yandex.net",
-            "domain:mc.yandex.ru",
-            "domain:adfox.yandex.ru",
-            "domain:adfox.ru",
-            "domain:yabs.yandex.ru",
-            "domain:ad.mail.ru",
-            "domain:top-fwz1.mail.ru",
-            "domain:mytarget.my.com",
-            "domain:target.my.com",
-            "domain:ads.vk.com",
-            "domain:ad.adriver.ru",
-            "domain:begun.ru"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ru",
-            "geosite:category-gov-ru",
-            "geosite:yandex",
-            "geosite:vk",
-            "geosite:mailru",
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$",
-            "regexp:.*\\.xn--p1ai$",
-            "regexp:.*\\.xn--p1acf$",
-            "domain:sberbank.com",
-            "domain:tinkoff.ru",
-            "domain:gosuslugi.ru",
-            "domain:2gis.com",
-            "domain:wildberries.ru",
-            "domain:ozon.ru"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:ru"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "balancerTag": "all-servers"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇦🇹 Автовыбор Австрия",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        {
-          "address": "77.88.8.8",
-          "domains": [
-            "geosite:category-ru",
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$",
-            "regexp:.*\\.xn--p1ai$"
-          ],
-          "skipFallback": true
-        },
-        "1.1.1.1",
-        "8.8.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "policy": {
-      "levels": {
-        "0": {
-          "handshake": 4,
-          "connIdle": 300
-        }
-      }
-    },
-    "observatory": {
-      "subjectSelector": [
-        "🇦🇹_Австрия_—_Вена_⛄_🥛"
-      ],
-      "probeUrl": "https://cp.cloudflare.com/generate_204",
-      "probeInterval": "1m",
-      "enableConcurrency": true
-    },
-    "inbounds": [
-      {
-        "tag": "socks-in",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http-in",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {},
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "🇦🇹_Австрия_—_Вена_⛄_🥛",
-        "protocol": "hysteria",
-        "settings": {
-          "version": 2,
-          "address": "62.60.239.64",
-          "port": 8443
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "vienna.allgoodvpn.su",
-            "alpn": [
-              "h3"
-            ]
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "0eb8aa8e7d845ff385fb1f6307c8a95a"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole",
-        "settings": {
-          "response": {
-            "type": "http"
-          }
-        }
-      }
-    ],
-    "routing": {
-      "domainStrategy": "IPIfNonMatch",
-      "balancers": [
-        {
-          "tag": "all-servers",
-          "selector": [
-            "🇦🇹_Австрия_—_Вена_⛄_🥛"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "fallbackTag": "🇦🇹_Австрия_—_Вена_⛄_🥛"
         }
       ],
       "rules": [
@@ -9057,256 +9094,6 @@
             "type": "leastPing"
           },
           "fallbackTag": "🇫🇮_🎮_Финляндия_📶_Gemini_🤖"
-        }
-      ],
-      "rules": [
-        {
-          "type": "field",
-          "ip": [
-            "geoip:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:private"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ads-all",
-            "domain:doubleclick.net",
-            "domain:googleadservices.com",
-            "domain:googlesyndication.com",
-            "domain:googletagservices.com",
-            "domain:googletagmanager.com",
-            "domain:google-analytics.com",
-            "domain:adservice.google.com",
-            "domain:pagead2.googlesyndication.com",
-            "domain:googleads.g.doubleclick.net",
-            "domain:static.doubleclick.net",
-            "domain:ad.youtube.com",
-            "domain:ads.youtube.com",
-            "domain:youtube.cleverads.vn",
-            "domain:imasdk.googleapis.com",
-            "domain:admob.com",
-            "domain:app-measurement.com",
-            "domain:adnxs.com",
-            "domain:adsrvr.org",
-            "domain:criteo.com",
-            "domain:taboola.com",
-            "domain:outbrain.com",
-            "domain:moatads.com",
-            "domain:scorecardresearch.com",
-            "domain:unityads.unity3d.com",
-            "domain:applovin.com",
-            "domain:mopub.com",
-            "domain:inmobi.com",
-            "domain:adcolony.com",
-            "domain:vungle.com",
-            "domain:ironsrc.com",
-            "domain:supersonicads.com",
-            "domain:chartboost.com",
-            "domain:facebook.net",
-            "domain:an.facebook.com",
-            "domain:an.yandex.ru",
-            "domain:awaps.yandex.net",
-            "domain:mc.yandex.ru",
-            "domain:adfox.yandex.ru",
-            "domain:adfox.ru",
-            "domain:yabs.yandex.ru",
-            "domain:ad.mail.ru",
-            "domain:top-fwz1.mail.ru",
-            "domain:mytarget.my.com",
-            "domain:target.my.com",
-            "domain:ads.vk.com",
-            "domain:ad.adriver.ru",
-            "domain:begun.ru"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "geosite:category-ru",
-            "geosite:category-gov-ru",
-            "geosite:yandex",
-            "geosite:vk",
-            "geosite:mailru",
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$",
-            "regexp:.*\\.xn--p1ai$",
-            "regexp:.*\\.xn--p1acf$",
-            "domain:sberbank.com",
-            "domain:tinkoff.ru",
-            "domain:gosuslugi.ru",
-            "domain:2gis.com",
-            "domain:wildberries.ru",
-            "domain:ozon.ru"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "geoip:ru"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "balancerTag": "all-servers"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇸🇪 Автовыбор Швеция",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        {
-          "address": "77.88.8.8",
-          "domains": [
-            "geosite:category-ru",
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$",
-            "regexp:.*\\.xn--p1ai$"
-          ],
-          "skipFallback": true
-        },
-        "1.1.1.1",
-        "8.8.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "policy": {
-      "levels": {
-        "0": {
-          "handshake": 4,
-          "connIdle": 300
-        }
-      }
-    },
-    "observatory": {
-      "subjectSelector": [
-        "🇸🇪_🎮_Швеция_📶_Youtube_📺"
-      ],
-      "probeUrl": "https://cp.cloudflare.com/generate_204",
-      "probeInterval": "1m",
-      "enableConcurrency": true
-    },
-    "inbounds": [
-      {
-        "tag": "socks-in",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      },
-      {
-        "tag": "http-in",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {},
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "🇸🇪_🎮_Швеция_📶_Youtube_📺",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.205.198",
-              "port": 443,
-              "users": [
-                {
-                  "id": "1f8fcf63-0409-457a-ab8c-7d128314e96c",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "46.243.205.198",
-            "fingerprint": "firefox",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "path": "/api/v2/session/CAgikYAkk4z7",
-            "headers": {
-              "Host": "87.242.94.43"
-            }
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole",
-        "settings": {
-          "response": {
-            "type": "http"
-          }
-        }
-      }
-    ],
-    "routing": {
-      "domainStrategy": "IPIfNonMatch",
-      "balancers": [
-        {
-          "tag": "all-servers",
-          "selector": [
-            "🇸🇪_🎮_Швеция_📶_Youtube_📺"
-          ],
-          "strategy": {
-            "type": "leastPing"
-          },
-          "fallbackTag": "🇸🇪_🎮_Швеция_📶_Youtube_📺"
         }
       ],
       "rules": [
